@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "title": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
+      "url": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
+      "summary": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse.",
+      "source": "ZDNet Security",
+      "published": "2026-11-30T17:47:32.945961+00:00",
+      "raw_score": 1.906869822723371,
+      "score": 37,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.13
+    },
+    {
+      "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+      "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+      "summary": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened.",
+      "source": "ZDNet Security",
+      "published": "2026-11-30T17:47:32.944580+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.13
+    },
+    {
+      "title": "Humans Have Rights. Machines Do Not.",
+      "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.techpolicy.press/humans-have-rights-machines-do-not/\">Tech Policy Press</a>.</em></p>\n<p>Last year, Character.AI <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf\">asked</a> a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two argum",
+      "source": "Schneier on Security",
+      "published": "2026-11-30T17:47:20.906076+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.13
+    },
+    {
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p>\n<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>\n<p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither good nor bad; nor is it neutral.&#34; This is certainly true of AI. It can support human agency. It c",
+      "source": "Schneier on Security",
+      "published": "2026-11-30T17:47:20.905486+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.13
+    },
+    {
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitt",
+      "source": "Schneier on Security",
+      "published": "2026-11-30T17:47:20.905334+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.13
+    },
+    {
       "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
       "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
       "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
@@ -707,59 +782,14 @@
         "General"
       ],
       "threshold": 7.05
-    },
-    {
-      "title": "Can AI help plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
-      "url": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
-      "summary": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse.",
-      "source": "ZDNet Security",
-      "published": "2026-11-23T13:51:48.380349+00:00",
-      "raw_score": 1.8835521210868078,
-      "score": 39,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "Usable Security at Luxury Hotels",
-      "url": "https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html",
-      "summary": "<p>Interesting <a href=\"https://www.benthamsgaze.org/2026/11/11/phishing-at-the-front-desk-usable-security-in-luxury-hotels/\">case study</a> from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine refund requests and got fraudulent ones approved.</p>\n<p>This is a good illustration why &#8220;just don&#8217;t click on links&#8221; is bad advice. It can&#8217;t work when answering strangers&#8217; emails is the job. Even worse, in",
-      "source": "Schneier on Security",
-      "published": "2026-11-23T13:51:36.556135+00:00",
-      "raw_score": 1.4934258125530917,
-      "score": 36,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Phishing"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not.",
-      "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.techpolicy.press/humans-have-rights-machines-do-not/\">Tech Policy Press</a>.</em></p>\n<p>Last year, Character.AI <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf\">asked</a> a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two argum",
-      "source": "Schneier on Security",
-      "published": "2026-11-23T13:51:36.555339+00:00",
-      "raw_score": 0.0,
-      "score": 26,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
     }
   ],
-  "updated": "2026-11-30T05:09:25.442178+00:00",
+  "updated": "2026-11-30T17:47:34.297729+00:00",
   "stats": {
-    "total": 50,
+    "total": 52,
     "relevant": 5,
     "critical": 0,
-    "new_this_run": 0,
+    "new_this_run": 5,
     "sources": 3
   }
 }
