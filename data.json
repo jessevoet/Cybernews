@@ -1,6 +1,111 @@
 {
   "items": [
     {
+      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
+      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out. Here’s our top picks.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T06:55:03.729626+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
+      "url": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
+      "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T06:55:03.727645+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
+      "url": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
+      "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T06:55:03.727505+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+      "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+      "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T06:55:03.727386+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+      "url": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
+      "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T06:55:03.727243+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+      "summary": "<p>We all kind of knew this, but the UK government has been <a href=\"https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\">forced</a> to admit it:</p>\n<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href=\"https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com\">Technical Capability Notice</a> (TCN). These are secret orders issued under Section",
+      "source": "Schneier on Security",
+      "published": "2026-12-04T06:54:52.567677+00:00",
+      "raw_score": 4.788990222806162,
+      "score": 50,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>\n<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of s",
+      "source": "Schneier on Security",
+      "published": "2026-12-04T06:54:52.567536+00:00",
+      "raw_score": 9.656639346420295,
+      "score": 80,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
       "title": "Gen Z is the least interested in AI at work – and it’s not even close",
       "url": "https://www.zdnet.com/innovation/gen-z-employees-ai-survey/",
       "summary": "Younger workers don’t find AI useful, according to a recent survey.",
@@ -753,104 +858,14 @@
         "General"
       ],
       "threshold": 7.14
-    },
-    {
-      "title": "90% of employers reject resumes that look like AI – yet half use AI to interview",
-      "url": "https://www.zdnet.com/innovation/ai-applications-skipped-interview/",
-      "summary": "In today’s job market, do applicants really have a choice of whether to comply with AI hiring tools?",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T00:52:25.080653+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "The Flipper One is more than a Zero 2.0 – it’s a $399 Linux computer with a $13M Kickstarter",
-      "url": "https://www.zdnet.com/tech/flipper-one-cost-features-linux-computer-kickstarter/",
-      "summary": "Backers are going big on the $759 Ultimate Bundle, but Flipper warns that rising RAM prices could affect production.",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T00:52:25.080534+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "Your Google AI mode searches can stay private now with ‘temporary threads’ – here’s how",
-      "url": "https://www.zdnet.com/innovation/google-ai-mode-searches-private-temporary-threads/",
-      "summary": "With temporary threads, any searches you run in Google’s AI Mode won’t be associated with your account or saved to your chat history.",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T00:52:25.080415+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "I’ve tested countless Linux distros, and Pond is unlike anything I’ve tried – here’s why",
-      "url": "https://www.zdnet.com/tech/pond-distro-arch-linux-unique-ui/",
-      "summary": "Feeling adventurous? This Linux distribution is exciting, efficient and totally unique.",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T00:52:25.080297+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "Meta Muse booked an Airbnb without permission – and that’s not the worst of it",
-      "url": "https://www.zdnet.com/tech/meta-muse-privacy-violatons-employees-report/",
-      "summary": "Meta employees have reported alarming privacy violations involving Muse, including unauthorized actions. An investigation also found the AI agent accessed private messages.",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T00:52:25.080190+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
-      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out. Here’s our top picks.",
-      "source": "ZDNet Security",
-      "published": "2026-11-26T16:23:31.776677+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
     }
   ],
-  "updated": "2026-12-03T08:28:14.061534+00:00",
+  "updated": "2026-12-04T06:55:05.113136+00:00",
   "stats": {
-    "total": 56,
-    "relevant": 7,
-    "critical": 1,
-    "new_this_run": 11,
+    "total": 57,
+    "relevant": 9,
+    "critical": 2,
+    "new_this_run": 7,
     "sources": 3
   }
 }
