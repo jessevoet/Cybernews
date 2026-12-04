@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
+      "url": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
+      "summary": "Need a more effective way to organize your thousands of photos and videos? Try this new iOS 27 feature.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T22:53:35.339717+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+      "url": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/",
+      "summary": "Screenless fitness bands are more popular than ever – and they have a surprising new leader.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T22:53:35.339618+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
+      "url": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/",
+      "summary": "Amazon’s ‘Alexa, thank my driver’ campaign is back for a limited time.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T22:53:35.339443+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+      "url": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+      "summary": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.",
+      "source": "ZDNet Security",
+      "published": "2026-12-04T22:53:35.339276+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "Recent Outages Have Economic Causes",
+      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy\">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href=\"https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html\">We Get the Infrastructure We Pay For</a>.&#8221;</em></p>\n<p>It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at <a href=\"https://www.the-ind",
+      "source": "Schneier on Security",
+      "published": "2026-12-04T22:53:23.308216+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
       "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
       "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
       "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p>\n<blockquote><p>More details from the dev:</p>\n<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable ",
@@ -828,59 +903,14 @@
         "General"
       ],
       "threshold": 6.94
-    },
-    {
-      "title": "Signal to restrict screenshots over AI agent concerns – again",
-      "url": "https://www.zdnet.com/innovation/signal-restricts-screenshots-over-ai-agent-concerns/",
-      "summary": "The messaging app similarly limited screenshots because of Microsoft Recall last year.",
-      "source": "ZDNet Security",
-      "published": "2026-11-27T19:15:35.918800+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.14
-    },
-    {
-      "title": "Opening a 400-Year-Old Cryptex",
-      "url": "https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html",
-      "summary": "<p>Researchers used CT scanning technology to recover the code and <a href=\"https://www.bbc.com/news/articles/c69qz9jzq4jro\">open</a> a 400-year-old cryptex padlock.</p>\n<p>You can buy a USB-drive <a href=\"https://puzzleboxworld.com/products/cryptex-antique-gold-color-usb-flash-drive-16-gb\">cryptex</a>.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-11-27T19:15:24.286286+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.14
-    },
-    {
-      "title": "Recent Outages Have Economic Causes",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy\">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href=\"https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html\">We Get the Infrastructure We Pay For</a>.&#8221;</em></p>\n<p>It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at <a href=\"https://www.the-ind",
-      "source": "Schneier on Security",
-      "published": "2026-11-27T19:15:24.285471+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.14
     }
   ],
-  "updated": "2026-12-04T15:31:21.091130+00:00",
+  "updated": "2026-12-04T22:53:36.653449+00:00",
   "stats": {
-    "total": 58,
+    "total": 60,
     "relevant": 9,
     "critical": 2,
-    "new_this_run": 1,
+    "new_this_run": 5,
     "sources": 3
   }
 }
