@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "The state with the most AI-related layoffs – and what it costs per person",
+      "url": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
+      "summary": "New data points to139,585 job cuts attributed to AI in the US this year. That’s $10 billion in estimated annual wages lost. Here’s where it’s the worst.",
+      "source": "ZDNet Security",
+      "published": "2026-12-06T19:40:20.362059+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "Bypassing Administrator Protection by Abusing UI Access",
+      "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
+      "summary": "In my last blog post I introduced the new Windows feature, Administrator Protection and how it aimed to create a secure boundary for UAC where one didn’t exist. I described one of the ways I was able to bypass the feature before it was released. In total I found 9 bypasses during my research that have now all been fixed. In this blog post I wanted to describe the root cause of 5 of those 9 issues, specifically the implementation of UI Access, how this has been a long standing problem with UAC th",
+      "source": "Google Project Zero",
+      "published": "2026-12-06T19:40:13.448661+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
+      "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
+      "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, assuming it’s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation’s remark",
+      "source": "Google Project Zero",
+      "published": "2026-12-06T19:40:13.448432+00:00",
+      "raw_score": 1.5646663218057457,
+      "score": 33,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
+      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
+      "source": "Google Project Zero",
+      "published": "2026-12-06T19:40:13.448206+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.38
+    },
+    {
       "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
       "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
       "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all of Android, until it was patched in January 2026. While we had an exploit chain for the Pixel 9, we wanted to see if it was possible to write a similar exploit chain for Pixel 10. Updating the Dolby Exploit Altering our exploit for CVE-2025-54957 was fairly straightforward. The m",
@@ -813,74 +873,14 @@
         "General"
       ],
       "threshold": 7.13
-    },
-    {
-      "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
-      "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
-      "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
-      "source": "ZDNet Security",
-      "published": "2026-11-29T17:18:03.975876+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "APT / Nation State"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "Bypassing Administrator Protection by Abusing UI Access",
-      "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
-      "summary": "In my last blog post I introduced the new Windows feature, Administrator Protection and how it aimed to create a secure boundary for UAC where one didn’t exist. I described one of the ways I was able to bypass the feature before it was released. In total I found 9 bypasses during my research that have now all been fixed. In this blog post I wanted to describe the root cause of 5 of those 9 issues, specifically the implementation of UI Access, how this has been a long standing problem with UAC th",
-      "source": "Google Project Zero",
-      "published": "2026-11-29T17:17:58.621924+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
-      "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
-      "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, assuming it’s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation’s remark",
-      "source": "Google Project Zero",
-      "published": "2026-11-29T17:17:58.621694+00:00",
-      "raw_score": 1.5646663218057457,
-      "score": 36,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
-    },
-    {
-      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
-      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
-      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
-      "source": "Google Project Zero",
-      "published": "2026-11-29T17:17:58.621449+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 6.94
     }
   ],
-  "updated": "2026-12-06T11:10:09.685161+00:00",
+  "updated": "2026-12-06T19:40:21.507775+00:00",
   "stats": {
     "total": 58,
     "relevant": 9,
     "critical": 2,
-    "new_this_run": 0,
+    "new_this_run": 4,
     "sources": 3
   }
 }
