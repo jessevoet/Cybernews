@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
+      "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+      "summary": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T00:11:20.998050+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+      "url": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+      "summary": "Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce. The solution? Try solving real problems for them.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T00:11:20.997897+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
+      "url": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
+      "summary": "An early look at Android Auto’s redesigned interface reveals a systemwide light mode and other big changes expected in 2027.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T00:11:20.997729+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p>\n<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>\n<p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither good nor bad; nor is it neutral.&#34; This is certainly true of AI. It can support human agency. It c",
+      "source": "Schneier on Security",
+      "published": "2026-12-08T00:11:09.643753+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitt",
+      "source": "Schneier on Security",
+      "published": "2026-12-08T00:11:09.643633+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p>\n<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>\n<p>Over a five-month period from July through November 2026, we submi",
+      "source": "Schneier on Security",
+      "published": "2026-12-08T00:11:09.642329+00:00",
+      "raw_score": 1.754802988759355,
+      "score": 35,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Data Breach"
+      ],
+      "threshold": 8.19
+    },
+    {
       "title": "The state with the most AI-related layoffs – and what it costs per person",
       "url": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
       "summary": "New data points to139,585 job cuts attributed to AI in the US this year. That’s $10 billion in estimated annual wages lost. Here’s where it’s the worst.",
@@ -798,89 +888,14 @@
         "General"
       ],
       "threshold": 7.13
-    },
-    {
-      "title": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
-      "url": "https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/",
-      "summary": "Investigators tried to bypass AI safeguards to generate plans. The results exposed security gaps and raised questions about preventing misuse.",
-      "source": "ZDNet Security",
-      "published": "2026-11-30T17:47:32.945961+00:00",
-      "raw_score": 1.906869822723371,
-      "score": 37,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
-      "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
-      "summary": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened.",
-      "source": "ZDNet Security",
-      "published": "2026-11-30T17:47:32.944580+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not.",
-      "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.techpolicy.press/humans-have-rights-machines-do-not/\">Tech Policy Press</a>.</em></p>\n<p>Last year, Character.AI <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf\">asked</a> a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two argum",
-      "source": "Schneier on Security",
-      "published": "2026-11-30T17:47:20.906076+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p>\n<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>\n<p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither good nor bad; nor is it neutral.&#34; This is certainly true of AI. It can support human agency. It c",
-      "source": "Schneier on Security",
-      "published": "2026-11-30T17:47:20.905486+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Will AI Break Cryptography This Week?",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitt",
-      "source": "Schneier on Security",
-      "published": "2026-11-30T17:47:20.905334+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
     }
   ],
-  "updated": "2026-12-07T10:44:44.036510+00:00",
+  "updated": "2026-12-08T00:11:22.134140+00:00",
   "stats": {
-    "total": 58,
-    "relevant": 9,
-    "critical": 2,
-    "new_this_run": 0,
+    "total": 59,
+    "relevant": 10,
+    "critical": 3,
+    "new_this_run": 6,
     "sources": 3
   }
 }
