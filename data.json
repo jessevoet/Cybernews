@@ -1,6 +1,142 @@
 {
   "items": [
     {
+      "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas – with one request",
+      "url": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/",
+      "summary": "He specifically said, ‘I expect everybody to relax over the holidays. Including me.’",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116918+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Your Fitbit Edge just got 4 new features – how to grab the update",
+      "url": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/",
+      "summary": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116787+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Google’s new Nano Banana 3 could be a Photoshop killer",
+      "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+      "summary": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116646+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 – how to try it",
+      "url": "https://www.zdnet.com/tech/safari-adaptive-dark-mode-ios-27-3/",
+      "summary": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116515+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "APT / Nation State"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Some businesses simply can’t stop a compromised agent, report finds",
+      "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+      "summary": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116373+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one",
+      "url": "https://www.zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro/",
+      "summary": "Google has ended support for the Pixel 6 and Pixel 6 Pro. Here’s what to know.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116230+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+      "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+      "summary": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.116081+00:00",
+      "raw_score": 12.709327711254286,
+      "score": 84,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Ultramarine Linux just made a major desktop switch – and it’s better than ever",
+      "url": "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/",
+      "summary": "With KDE Plasma replacing Budgie, this Linux distro offers a faster, more flexible, and arguably more user-friendly take on Fedora.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T22:48:01.115887+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "What Apple Knows About Its Users",
+      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "summary": "<p><a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Interesting</a>:</p>\n<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the ",
+      "source": "Schneier on Security",
+      "published": "2026-12-08T22:47:48.384037+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
       "title": "Dunkin’ is giving away 1 million free coffees – how to get yours",
       "url": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
       "summary": "Need a pick-me-up after the holiday? Dunkin’ is giving away 1 million free coffees today via social media.",
@@ -785,12 +921,12 @@
       "threshold": 7.13
     }
   ],
-  "updated": "2026-12-08T11:29:05.674169+00:00",
+  "updated": "2026-12-08T22:48:02.289042+00:00",
   "stats": {
-    "total": 52,
-    "relevant": 10,
+    "total": 61,
+    "relevant": 11,
     "critical": 3,
-    "new_this_run": 3,
+    "new_this_run": 9,
     "sources": 3
   }
 }
