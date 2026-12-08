@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Dunkin’ is giving away 1 million free coffees – how to get yours",
+      "url": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
+      "summary": "Need a pick-me-up after the holiday? Dunkin’ is giving away 1 million free coffees today via social media.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T11:29:04.379646+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
+      "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+      "summary": "AWS Quick brings Amazon’s AI ambitions into documents, spreadsheets, and presentations.",
+      "source": "ZDNet Security",
+      "published": "2026-12-08T11:29:04.379511+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
+      "source": "Google Project Zero",
+      "published": "2026-12-08T11:28:57.443504+00:00",
+      "raw_score": 5.8247662231928174,
+      "score": 58,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 8.19
+    },
+    {
       "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
       "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
       "summary": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
@@ -738,164 +783,14 @@
         "General"
       ],
       "threshold": 7.13
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang is back after a stunning reversal",
-      "url": "https://www.zdnet.com/innovation/jensen-huang-is-back-as-nvidia-ceo-after-a-stunning-reversal/",
-      "summary": "Nvidia’s board unanimously reinstated Huang 11 days after his removal, but his troubles may not be over.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.039565+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Pixel Weather’s new feature lets you report your local conditions now",
-      "url": "https://www.zdnet.com/tech/pixel-weather-feature-local-weather-reports/",
-      "summary": "Weather apps are notoriously inaccurate. Google’s new feature can help.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.039468+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "You won’t see a Galaxy Watch 10 until 2028 – here’s why",
-      "url": "https://www.zdnet.com/tech/samsung-galaxy-watch-10-biannual-release-2028/",
-      "summary": "In an effort to cut costs, Samsung is postponing the launch of the Galaxy Watch 10, according to reports. Here’s what to know.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.039371+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "How to save your Google Nest app videos before the January shutdown",
-      "url": "https://www.zdnet.com/home-and-office/how-to-save-your-google-nest-app-videos-switch-to-google-home/",
-      "summary": "Google is retiring the Nest app in favor of the Google Home app. Here’s how to transfer your data.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.039259+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Claude can ship code for you now – how to try it (if you dare)",
-      "url": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-      "summary": "Would you let a few Claude agents review and ship your code for you?",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.039158+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Google Search may become the world’s first mainstream AI agent in 2027",
-      "url": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
-      "summary": "Google has a radical new vision for Search and it’ll look nothing like you’re used to.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.038265+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
-      "url": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
-      "summary": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.038161+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Dunkin’ is giving away 1 million free coffees – how to get yours",
-      "url": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
-      "summary": "Need a pick-me-up after the holiday? Dunkin’ is giving away 1 million free coffees today via social media.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.038053+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
-      "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
-      "summary": "AWS Quick brings Amazon’s AI ambitions into documents, spreadsheets, and presentations.",
-      "source": "ZDNet Security",
-      "published": "2026-12-01T08:07:17.037930+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
-    },
-    {
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
-      "source": "Google Project Zero",
-      "published": "2026-12-01T08:07:09.471153+00:00",
-      "raw_score": 5.8247662231928174,
-      "score": 63,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.13
     }
   ],
-  "updated": "2026-12-08T00:11:22.134140+00:00",
+  "updated": "2026-12-08T11:29:05.674169+00:00",
   "stats": {
-    "total": 59,
+    "total": 52,
     "relevant": 10,
     "critical": 3,
-    "new_this_run": 6,
+    "new_this_run": 3,
     "sources": 3
   }
 }
