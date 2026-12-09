@@ -1,6 +1,142 @@
 {
   "items": [
     {
+      "title": "4 skills security pros need now that AI rewrote all the job descriptions",
+      "url": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
+      "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133804+00:00",
+      "raw_score": 4.337427258631143,
+      "score": 45,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings",
+      "url": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
+      "summary": "OpenRouter’s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here’s why.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133684+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "How to use Firefox’s new free VPN on your iPhone – and when to upgrade",
+      "url": "https://www.zdnet.com/tech/iphone-firefox-free-built-in-vpn-ios/",
+      "summary": "The Firefox for iOS built-in VPN should work fine for web browsing and email, although it can block certain iOS features.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133576+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "YouTube is finally coming to Android Auto – with a catch",
+      "url": "https://www.zdnet.com/tech/youtube-android-auto-compatibility/",
+      "summary": "Android Auto users can finally ditch annoying workarounds for native YouTube support, but not for every make and model.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133477+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
+      "url": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
+      "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133384+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70",
+      "url": "https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay/",
+      "summary": "AAWireless just launched the Nano and Nexus adapters. Here’s what to know.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133277+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "APT / Nation State"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+      "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+      "summary": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133176+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+      "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+      "summary": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+      "source": "ZDNet Security",
+      "published": "2026-12-09T22:56:06.133060+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p>\n<p>It&#8217;s been a crazy week for cryptography and AI.</p>\n<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>\n<p>Getting that math right u",
+      "source": "Schneier on Security",
+      "published": "2026-12-09T22:55:55.867373+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability",
+        "ICS / OT"
+      ],
+      "threshold": 9.99
+    },
+    {
       "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
       "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
       "summary": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804, that I and 14 others reported. This issue is an incomplete fix for CVE-2026-50343, a bug dubbed “Dark Elevator” by Calif. The root cause of the bug was a dangling COM object registration for the CrossDevice COM object with the CLSID {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}. A COM registration typically needs two parts: a server executable, which for in-process components is a ",
@@ -786,12 +922,12 @@
       "threshold": 7.29
     }
   ],
-  "updated": "2026-12-09T07:20:27.655493+00:00",
+  "updated": "2026-12-09T22:56:07.155886+00:00",
   "stats": {
-    "total": 52,
-    "relevant": 9,
-    "critical": 2,
-    "new_this_run": 3,
+    "total": 61,
+    "relevant": 10,
+    "critical": 3,
+    "new_this_run": 9,
     "sources": 3
   }
 }
