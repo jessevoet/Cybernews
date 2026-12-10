@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+      "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+      "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
+      "source": "Google Project Zero",
+      "published": "2026-12-10T10:58:22.122667+00:00",
+      "raw_score": 1.5541416604483076,
+      "score": 32,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "How to fix a bug in a fix",
+      "url": "https://projectzero.google/2026/10/emergency-patching.html",
+      "summary": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they are unable to fix vulnerabilities that are causing immediate user harm, due to limitations in their patch delivery systems. Since Project Zero encounters a wide array of systems designed to protect users in the case of exceptional exploitation scenarios, both through vendor discu",
+      "source": "Google Project Zero",
+      "published": "2026-12-10T10:58:22.122293+00:00",
+      "raw_score": 3.2734223403067078,
+      "score": 40,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 9.99
+    },
+    {
+      "title": "Location Detection Using Quantum Mechanics",
+      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+      "summary": "<p>Totally impractical, but <a href=\"https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436\">interesting</a>:</p>\n<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each ve",
+      "source": "Schneier on Security",
+      "published": "2026-12-10T10:58:16.492041+00:00",
+      "raw_score": 5.8741286488130955,
+      "score": 52,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "ICS / OT",
+        "Phishing"
+      ],
+      "threshold": 9.99
+    },
+    {
       "title": "4 skills security pros need now that AI rewrote all the job descriptions",
       "url": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
       "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.",
@@ -753,181 +800,14 @@
         "General"
       ],
       "threshold": 8.38
-    },
-    {
-      "title": "Gen Z is the least interested in AI at work – and it’s not even close",
-      "url": "https://www.zdnet.com/innovation/gen-z-employees-ai-survey/",
-      "summary": "Younger workers don’t find AI useful, according to a recent survey.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.859880+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "You can turn Claude artifacts into Windows and Mac apps now – here’s how",
-      "url": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
-      "summary": "Anthropic’s new ‘install as app’ feature makes it easy to turn your Claude artifacts into desktop apps on your computer – with some limitations.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.859782+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
-      "url": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
-      "summary": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – for free.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.858222+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "The iPhone Duo is outselling better foldables from Samsung – but why?",
-      "url": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
-      "summary": "Reports say Apple’s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.858098+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how",
-      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
-      "summary": "A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here’s how they work.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.857997+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Your Android’s best security feature just got a big update – how to get it",
-      "url": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
-      "summary": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.857879+00:00",
-      "raw_score": 1.5535061613339631,
-      "score": 33,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-      "url": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
-      "summary": "Employers are looking for a specific skill in human workers, and it’s not something AI can replicate.",
-      "source": "ZDNet Security",
-      "published": "2026-12-03T08:28:12.857728+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Testing race conditions with memory access tracing and stack-based delay injection",
-      "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
-      "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
-      "source": "Google Project Zero",
-      "published": "2026-12-03T08:28:06.948283+00:00",
-      "raw_score": 1.5541416604483076,
-      "score": 33,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "How to fix a bug in a fix",
-      "url": "https://projectzero.google/2026/10/emergency-patching.html",
-      "summary": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they are unable to fix vulnerabilities that are causing immediate user harm, due to limitations in their patch delivery systems. Since Project Zero encounters a wide array of systems designed to protect users in the case of exceptional exploitation scenarios, both through vendor discu",
-      "source": "Google Project Zero",
-      "published": "2026-12-03T08:28:06.947992+00:00",
-      "raw_score": 3.2734223403067078,
-      "score": 45,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Vulnerability",
-        "Advisory"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "summary": "<p>Daniel Meissler is <a href=\"https://newsletter.danielmiessler.com/p/whos-hacking-with-ai\">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-03T08:28:00.560331+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.29
-    },
-    {
-      "title": "Location Detection Using Quantum Mechanics",
-      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "summary": "<p>Totally impractical, but <a href=\"https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436\">interesting</a>:</p>\n<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each ve",
-      "source": "Schneier on Security",
-      "published": "2026-12-03T08:28:00.559739+00:00",
-      "raw_score": 5.8741286488130955,
-      "score": 62,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "ICS / OT",
-        "Phishing"
-      ],
-      "threshold": 7.29
     }
   ],
-  "updated": "2026-12-09T22:56:07.155886+00:00",
+  "updated": "2026-12-10T10:58:28.684458+00:00",
   "stats": {
-    "total": 61,
+    "total": 53,
     "relevant": 10,
     "critical": 3,
-    "new_this_run": 9,
+    "new_this_run": 3,
     "sources": 3
   }
 }
