@@ -1,6 +1,142 @@
 {
   "items": [
     {
+      "title": "3 lightweight Linux desktops for beginners with older PCs – plus a bonus pick",
+      "url": "https://www.zdnet.com/tech/lightweight-linux-desktops-beginners-older-pcs/",
+      "summary": "My top choice runs almost exactly like Windows.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T21:34:21.331955+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+      "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
+      "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T21:34:21.331788+00:00",
+      "raw_score": 5.224141380750873,
+      "score": 50,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "How to get up to $95 from Apple’s Siri AI settlement – if you file by Dec 21",
+      "url": "https://www.zdnet.com/tech/claim-your-payout-now-from-apple-siri-ai-settlement/",
+      "summary": "Got an iPhone 15 Pro, Pro Max, or 16? Apple is doling out $250 million – here’s how to file a claim to get your cut – but hurry.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T21:34:21.331620+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
+      "url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
+      "summary": "Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T21:34:21.331459+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Data Breach"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics",
+      "url": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
+      "summary": "A federal judge must approve the settlement before customer refunds can be issued.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T21:34:21.331285+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "ICS / OT"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+      "summary": "<p>We all kind of knew this, but the UK government has been <a href=\"https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\">forced</a> to admit it:</p>\n<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href=\"https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com\">Technical Capability Notice</a> (TCN). These are secret orders issued under Section",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T21:34:10.946626+00:00",
+      "raw_score": 4.788990222806162,
+      "score": 48,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>\n<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of s",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T21:34:10.946489+00:00",
+      "raw_score": 9.656639346420295,
+      "score": 73,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p>\n<blockquote><p>More details from the dev:</p>\n<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable ",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T21:34:10.946355+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.54
+    },
+    {
+      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+      "summary": "<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>\n<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the ",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T21:34:10.945315+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.54
+    },
+    {
       "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
       "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
       "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
@@ -785,134 +921,14 @@
         "General"
       ],
       "threshold": 8.38
-    },
-    {
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p>\n<blockquote><p>More details from the dev:</p>\n<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable ",
-      "source": "Schneier on Security",
-      "published": "2026-12-04T15:31:09.094257+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.58
-    },
-    {
-      "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
-      "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-      "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out. Here’s our top picks.",
-      "source": "ZDNet Security",
-      "published": "2026-12-04T06:55:03.729626+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
-      "url": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
-      "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
-      "source": "ZDNet Security",
-      "published": "2026-12-04T06:55:03.727645+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
-      "url": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/",
-      "summary": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
-      "source": "ZDNet Security",
-      "published": "2026-12-04T06:55:03.727505+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
-      "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-      "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
-      "source": "ZDNet Security",
-      "published": "2026-12-04T06:55:03.727386+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "The GTA VI Infinite Money Glitch is real – but likely not for long",
-      "url": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
-      "summary": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
-      "source": "ZDNet Security",
-      "published": "2026-12-04T06:55:03.727243+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "summary": "<p>We all kind of knew this, but the UK government has been <a href=\"https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\">forced</a> to admit it:</p>\n<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href=\"https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com\">Technical Capability Notice</a> (TCN). These are secret orders issued under Section",
-      "source": "Schneier on Security",
-      "published": "2026-12-04T06:54:52.567677+00:00",
-      "raw_score": 4.788990222806162,
-      "score": 50,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>\n<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of s",
-      "source": "Schneier on Security",
-      "published": "2026-12-04T06:54:52.567536+00:00",
-      "raw_score": 9.656639346420295,
-      "score": 80,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
     }
   ],
-  "updated": "2026-12-11T04:08:47.914150+00:00",
+  "updated": "2026-12-11T21:34:22.492244+00:00",
   "stats": {
-    "total": 60,
-    "relevant": 13,
+    "total": 61,
+    "relevant": 14,
     "critical": 5,
-    "new_this_run": 7,
+    "new_this_run": 9,
     "sources": 3
   }
 }
