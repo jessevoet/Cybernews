@@ -1,6 +1,111 @@
 {
   "items": [
     {
+      "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+      "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+      "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T04:08:46.686996+00:00",
+      "raw_score": 1.9552811863468134,
+      "score": 34,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
+      "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+      "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T04:08:46.686850+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+      "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+      "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T04:08:46.686751+00:00",
+      "raw_score": 5.7443136510492705,
+      "score": 53,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
+      "url": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
+      "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T04:08:46.686574+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
+      "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+      "summary": "Google’s 2026 Year in Search details the most-searched sports, movies, games, and more.",
+      "source": "ZDNet Security",
+      "published": "2026-12-11T04:08:46.686385+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
+      "source": "Google Project Zero",
+      "published": "2026-12-11T04:08:39.857503+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.67
+    },
+    {
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>\n<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T04:08:33.953957+00:00",
+      "raw_score": 0.0,
+      "score": 25,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.67
+    },
+    {
       "title": "Testing race conditions with memory access tracing and stack-based delay injection",
       "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
       "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
@@ -802,12 +907,12 @@
       "threshold": 8.38
     }
   ],
-  "updated": "2026-12-10T10:58:28.684458+00:00",
+  "updated": "2026-12-11T04:08:47.914150+00:00",
   "stats": {
-    "total": 53,
-    "relevant": 10,
-    "critical": 3,
-    "new_this_run": 3,
+    "total": 60,
+    "relevant": 13,
+    "critical": 5,
+    "new_this_run": 7,
     "sources": 3
   }
 }
