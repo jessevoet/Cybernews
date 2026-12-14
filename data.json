@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
+      "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
+      "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, assuming it’s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation’s remark",
+      "source": "Google Project Zero",
+      "published": "2026-12-14T08:22:53.202451+00:00",
+      "raw_score": 1.5646663218057457,
+      "score": 33,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.44
+    },
+    {
+      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
+      "source": "Google Project Zero",
+      "published": "2026-12-14T08:22:53.202288+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 9.44
+    },
+    {
       "title": "YouTube audiobooks are here, and many are free – how to listen today",
       "url": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
       "summary": "The audiobook market is booming, and everyone wants in, including YouTube.",
@@ -831,74 +861,14 @@
         "Data Breach"
       ],
       "threshold": 8.19
-    },
-    {
-      "title": "The state with the most AI-related layoffs – and what it costs per person",
-      "url": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
-      "summary": "New data points to139,585 job cuts attributed to AI in the US this year. That’s $10 billion in estimated annual wages lost. Here’s where it’s the worst.",
-      "source": "ZDNet Security",
-      "published": "2026-12-06T19:40:20.362059+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "Bypassing Administrator Protection by Abusing UI Access",
-      "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
-      "summary": "In my last blog post I introduced the new Windows feature, Administrator Protection and how it aimed to create a secure boundary for UAC where one didn’t exist. I described one of the ways I was able to bypass the feature before it was released. In total I found 9 bypasses during my research that have now all been fixed. In this blog post I wanted to describe the root cause of 5 of those 9 issues, specifically the implementation of UI Access, how this has been a long standing problem with UAC th",
-      "source": "Google Project Zero",
-      "published": "2026-12-06T19:40:13.448661+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
-      "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
-      "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, assuming it’s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation’s remark",
-      "source": "Google Project Zero",
-      "published": "2026-12-06T19:40:13.448432+00:00",
-      "raw_score": 1.5646663218057457,
-      "score": 33,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
-    },
-    {
-      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
-      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
-      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
-      "source": "Google Project Zero",
-      "published": "2026-12-06T19:40:13.448206+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 8.38
     }
   ],
-  "updated": "2026-12-13T18:39:17.141735+00:00",
+  "updated": "2026-12-14T08:23:14.493644+00:00",
   "stats": {
-    "total": 59,
+    "total": 57,
     "relevant": 15,
     "critical": 6,
-    "new_this_run": 0,
+    "new_this_run": 2,
     "sources": 3
   }
 }
