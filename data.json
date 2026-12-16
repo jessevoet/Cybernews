@@ -1,6 +1,111 @@
 {
   "items": [
     {
+      "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+      "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+      "summary": "Are you talking to ChatGPT about your personal life?",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.889766+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+      "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+      "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.889606+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Starlink wins in small countries – but struggles elsewhere, Cloudflare finds",
+      "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+      "summary": "Starlink is filling internet gaps – but it’s not a replacement for many countries.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.889443+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.889259+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+      "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+      "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.889109+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.888955+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
+      "title": "Strava’s new chatbot will discuss your fitness data with you",
+      "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+      "source": "ZDNet Security",
+      "published": "2026-12-16T21:32:30.888779+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.43
+    },
+    {
       "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
       "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
       "summary": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804, that I and 14 others reported. This issue is an incomplete fix for CVE-2026-50343, a bug dubbed “Dark Elevator” by Calif. The root cause of the bug was a dangling COM object registration for the CrossDevice COM object with the CLSID {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}. A COM registration typically needs two parts: a server executable, which for in-process components is a ",
@@ -877,12 +982,12 @@
       "threshold": 9.99
     }
   ],
-  "updated": "2026-12-16T12:59:19.671466+00:00",
+  "updated": "2026-12-16T21:32:32.104518+00:00",
   "stats": {
-    "total": 58,
+    "total": 65,
     "relevant": 14,
     "critical": 6,
-    "new_this_run": 3,
+    "new_this_run": 7,
     "sources": 3
   }
 }
