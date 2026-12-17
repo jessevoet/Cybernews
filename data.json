@@ -862,12 +862,12 @@
       "threshold": 9.99
     }
   ],
-  "updated": "2026-12-17T01:58:45.817268+00:00",
+  "updated": "2026-12-17T08:05:18.560813+00:00",
   "stats": {
     "total": 57,
     "relevant": 14,
     "critical": 6,
-    "new_this_run": 1,
+    "new_this_run": 0,
     "sources": 3
   }
 }
