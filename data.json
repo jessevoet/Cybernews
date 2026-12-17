@@ -1,6 +1,82 @@
 {
   "items": [
     {
+      "title": "Oura’s year-end report reveals the workout that dominated 2026",
+      "url": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
+      "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
+      "source": "ZDNet Security",
+      "published": "2026-12-17T15:29:44.447586+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
+      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+      "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
+      "source": "ZDNet Security",
+      "published": "2026-12-17T15:29:44.447451+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
+      "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+      "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+      "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
+      "source": "Google Project Zero",
+      "published": "2026-12-17T15:29:36.377004+00:00",
+      "raw_score": 1.5541416604483076,
+      "score": 33,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
+      "title": "How to fix a bug in a fix",
+      "url": "https://projectzero.google/2026/10/emergency-patching.html",
+      "summary": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they are unable to fix vulnerabilities that are causing immediate user harm, due to limitations in their patch delivery systems. Since Project Zero encounters a wide array of systems designed to protect users in the case of exceptional exploitation scenarios, both through vendor discu",
+      "source": "Google Project Zero",
+      "published": "2026-12-17T15:29:36.376730+00:00",
+      "raw_score": 3.2734223403067078,
+      "score": 44,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 7.65
+    },
+    {
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/2612.03048v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/2612.02490v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>\n<p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50926820\">comments</a>:</p>\n<blockquote><p>If this holds this is a huge result. The constant factor in",
+      "source": "Schneier on Security",
+      "published": "2026-12-17T15:29:31.275743+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
       "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
       "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
       "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p>\n<p>It&#8217;s been a crazy week for cryptography and AI.</p>\n<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>\n<p>Getting that math right u",
@@ -813,61 +889,14 @@
         "General"
       ],
       "threshold": 9.67
-    },
-    {
-      "title": "Testing race conditions with memory access tracing and stack-based delay injection",
-      "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
-      "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
-      "source": "Google Project Zero",
-      "published": "2026-12-10T10:58:22.122667+00:00",
-      "raw_score": 1.5541416604483076,
-      "score": 32,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.99
-    },
-    {
-      "title": "How to fix a bug in a fix",
-      "url": "https://projectzero.google/2026/10/emergency-patching.html",
-      "summary": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they are unable to fix vulnerabilities that are causing immediate user harm, due to limitations in their patch delivery systems. Since Project Zero encounters a wide array of systems designed to protect users in the case of exceptional exploitation scenarios, both through vendor discu",
-      "source": "Google Project Zero",
-      "published": "2026-12-10T10:58:22.122293+00:00",
-      "raw_score": 3.2734223403067078,
-      "score": 40,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Vulnerability",
-        "Advisory"
-      ],
-      "threshold": 9.99
-    },
-    {
-      "title": "Location Detection Using Quantum Mechanics",
-      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "summary": "<p>Totally impractical, but <a href=\"https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436\">interesting</a>:</p>\n<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each ve",
-      "source": "Schneier on Security",
-      "published": "2026-12-10T10:58:16.492041+00:00",
-      "raw_score": 5.8741286488130955,
-      "score": 52,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "ICS / OT",
-        "Phishing"
-      ],
-      "threshold": 9.99
     }
   ],
-  "updated": "2026-12-17T08:05:18.560813+00:00",
+  "updated": "2026-12-17T15:29:45.573508+00:00",
   "stats": {
-    "total": 57,
-    "relevant": 14,
+    "total": 59,
+    "relevant": 13,
     "critical": 6,
-    "new_this_run": 0,
+    "new_this_run": 5,
     "sources": 3
   }
 }
