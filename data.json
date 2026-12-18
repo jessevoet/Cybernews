@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
+      "source": "Google Project Zero",
+      "published": "2026-12-18T06:01:00.710049+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>\n<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-18T06:00:55.292193+00:00",
+      "raw_score": 0.0,
+      "score": 22,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.65
+    },
+    {
       "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
       "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
       "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
@@ -844,119 +874,14 @@
         "General"
       ],
       "threshold": 9.54
-    },
-    {
-      "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
-      "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
-      "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
-      "source": "ZDNet Security",
-      "published": "2026-12-11T04:08:46.686996+00:00",
-      "raw_score": 1.9552811863468134,
-      "score": 34,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
-      "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
-      "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
-      "source": "ZDNet Security",
-      "published": "2026-12-11T04:08:46.686850+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-      "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-      "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
-      "source": "ZDNet Security",
-      "published": "2026-12-11T04:08:46.686751+00:00",
-      "raw_score": 5.7443136510492705,
-      "score": 53,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
-      "url": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
-      "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
-      "source": "ZDNet Security",
-      "published": "2026-12-11T04:08:46.686574+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
-      "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
-      "summary": "Google’s 2026 Year in Search details the most-searched sports, movies, games, and more.",
-      "source": "ZDNet Security",
-      "published": "2026-12-11T04:08:46.686385+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
-      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
-      "source": "Google Project Zero",
-      "published": "2026-12-11T04:08:39.857503+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.67
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>\n<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-11T04:08:33.953957+00:00",
-      "raw_score": 0.0,
-      "score": 25,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.67
     }
   ],
-  "updated": "2026-12-18T00:01:34.659866+00:00",
+  "updated": "2026-12-18T06:01:08.893059+00:00",
   "stats": {
-    "total": 63,
-    "relevant": 13,
-    "critical": 6,
-    "new_this_run": 0,
+    "total": 58,
+    "relevant": 10,
+    "critical": 4,
+    "new_this_run": 2,
     "sources": 3
   }
 }
