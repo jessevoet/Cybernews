@@ -951,12 +951,12 @@
       "threshold": 9.67
     }
   ],
-  "updated": "2026-12-17T20:08:57.132539+00:00",
+  "updated": "2026-12-18T00:01:34.659866+00:00",
   "stats": {
     "total": 63,
     "relevant": 13,
     "critical": 6,
-    "new_this_run": 4,
+    "new_this_run": 0,
     "sources": 3
   }
 }
