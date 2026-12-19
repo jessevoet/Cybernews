@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
+      "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
+      "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all of Android, until it was patched in January 2026. While we had an exploit chain for the Pixel 9, we wanted to see if it was possible to write a similar exploit chain for Pixel 10. Updating the Dolby Exploit Altering our exploit for CVE-2025-54957 was fairly straightforward. The m",
+      "source": "Google Project Zero",
+      "published": "2026-12-19T13:42:40.758356+00:00",
+      "raw_score": 7.092005476157869,
+      "score": 68,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 7.75
+    },
+    {
+      "title": "Policy and Disclosure: 2026 Edition",
+      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+      "summary": "Since 2021, Project Zero has followed a “90 + 30” vulnerability disclosure policy, allowing vendors up to 90 days to remediate a vulnerability plus an extra 30 days “soak time” for patch rollout. Our goal was to encourage faster patching and give vendors time to deliver patches to users. The advent of AI-assisted vulnerability discovery and exploitation has changed the threat landscape such that the vulnerability remediation timeline encouraged by our disclosure policy is clearly insufficient. L",
+      "source": "Google Project Zero",
+      "published": "2026-12-19T13:42:40.757679+00:00",
+      "raw_score": 6.695348570345186,
+      "score": 65,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 7.75
+    },
+    {
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-19T13:42:35.614660+00:00",
+      "raw_score": 1.7285465849375194,
+      "score": 34,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.75
+    },
+    {
       "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
       "url": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
       "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
@@ -781,106 +828,14 @@
         "General"
       ],
       "threshold": 9.44
-    },
-    {
-      "title": "YouTube audiobooks are here, and many are free – how to listen today",
-      "url": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
-      "summary": "The audiobook market is booming, and everyone wants in, including YouTube.",
-      "source": "ZDNet Security",
-      "published": "2026-12-12T11:36:47.781195+00:00",
-      "raw_score": 0.0,
-      "score": 26,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
-      "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
-      "summary": "But can Americans ever really kick their Meta addiction?",
-      "source": "ZDNet Security",
-      "published": "2026-12-12T11:36:47.781070+00:00",
-      "raw_score": 0.0,
-      "score": 26,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
-      "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
-      "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all of Android, until it was patched in January 2026. While we had an exploit chain for the Pixel 9, we wanted to see if it was possible to write a similar exploit chain for Pixel 10. Updating the Dolby Exploit Altering our exploit for CVE-2025-54957 was fairly straightforward. The m",
-      "source": "Google Project Zero",
-      "published": "2026-12-12T11:36:41.687565+00:00",
-      "raw_score": 7.092005476157869,
-      "score": 61,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "Vulnerability",
-        "Advisory"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "Policy and Disclosure: 2026 Edition",
-      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-      "summary": "Since 2021, Project Zero has followed a “90 + 30” vulnerability disclosure policy, allowing vendors up to 90 days to remediate a vulnerability plus an extra 30 days “soak time” for patch rollout. Our goal was to encourage faster patching and give vendors time to deliver patches to users. The advent of AI-assisted vulnerability discovery and exploitation has changed the threat landscape such that the vulnerability remediation timeline encouraged by our disclosure policy is clearly insufficient. L",
-      "source": "Google Project Zero",
-      "published": "2026-12-12T11:36:41.687042+00:00",
-      "raw_score": 6.695348570345186,
-      "score": 59,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "Vulnerability",
-        "Advisory"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-12T11:36:36.177000+00:00",
-      "raw_score": 1.754802988759355,
-      "score": 34,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-12T11:36:36.176421+00:00",
-      "raw_score": 1.7285465849375194,
-      "score": 34,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.44
     }
   ],
-  "updated": "2026-12-19T07:13:18.210366+00:00",
+  "updated": "2026-12-19T13:42:47.553778+00:00",
   "stats": {
-    "total": 58,
-    "relevant": 8,
-    "critical": 3,
-    "new_this_run": 0,
+    "total": 55,
+    "relevant": 7,
+    "critical": 2,
+    "new_this_run": 3,
     "sources": 3
   }
 }
