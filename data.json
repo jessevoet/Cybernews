@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
+      "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+      "source": "ZDNet Security",
+      "published": "2026-12-21T18:23:41.741027+00:00",
+      "raw_score": 0.0,
+      "score": 23,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.75
+    },
+    {
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+      "source": "ZDNet Security",
+      "published": "2026-12-21T18:23:41.740899+00:00",
+      "raw_score": 0.0,
+      "score": 23,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.75
+    },
+    {
+      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
+      "source": "Google Project Zero",
+      "published": "2026-12-21T18:23:36.104841+00:00",
+      "raw_score": 0.0,
+      "score": 23,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.75
+    },
+    {
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p>\n<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, includ",
+      "source": "Schneier on Security",
+      "published": "2026-12-21T18:23:30.641955+00:00",
+      "raw_score": 0.0,
+      "score": 23,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.75
+    },
+    {
       "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
       "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
       "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
@@ -813,44 +873,14 @@
         "General"
       ],
       "threshold": 7.32
-    },
-    {
-      "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
-      "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
-      "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, assuming it’s documented at all. It can give you an idea of how long the API has existed as well as its security properties. The documentation’s remark",
-      "source": "Google Project Zero",
-      "published": "2026-12-14T08:22:53.202451+00:00",
-      "raw_score": 1.5646663218057457,
-      "score": 33,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.44
-    },
-    {
-      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
-      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
-      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
-      "source": "Google Project Zero",
-      "published": "2026-12-14T08:22:53.202288+00:00",
-      "raw_score": 0.0,
-      "score": 26,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 9.44
     }
   ],
-  "updated": "2026-12-21T08:04:47.722413+00:00",
+  "updated": "2026-12-21T18:23:42.800119+00:00",
   "stats": {
-    "total": 56,
+    "total": 58,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 0,
+    "new_this_run": 4,
     "sources": 3
   }
 }
