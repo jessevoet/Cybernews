@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+      "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+      "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T16:19:22.380152+00:00",
+      "raw_score": 13.926780101946292,
+      "score": 85,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 10.81
+    },
+    {
       "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
       "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
       "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
@@ -815,12 +831,12 @@
       "threshold": 7.18
     }
   ],
-  "updated": "2026-12-22T08:12:08.102939+00:00",
+  "updated": "2026-12-22T16:19:23.714641+00:00",
   "stats": {
-    "total": 54,
-    "relevant": 6,
-    "critical": 1,
-    "new_this_run": 3,
+    "total": 55,
+    "relevant": 7,
+    "critical": 2,
+    "new_this_run": 1,
     "sources": 3
   }
 }
