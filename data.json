@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+      "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
+      "summary": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T01:06:03.837228+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+      "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+      "summary": "The company said its six-week training pause did not apply to these releases.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T01:06:03.837073+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
+      "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+      "summary": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year – versus 67% of SMBs without agents.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T01:06:03.836978+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+      "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+      "summary": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T01:06:03.836819+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+      "url": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+      "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T01:06:03.836660+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
       "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
       "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
       "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
@@ -875,12 +950,12 @@
       "threshold": 7.32
     }
   ],
-  "updated": "2026-12-21T18:23:42.800119+00:00",
+  "updated": "2026-12-22T01:06:04.992871+00:00",
   "stats": {
-    "total": 58,
+    "total": 63,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 4,
+    "new_this_run": 5,
     "sources": 3
   }
 }
