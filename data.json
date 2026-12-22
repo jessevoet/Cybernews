@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
+      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T08:12:06.871751+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "summary": "<p>Another historical cipher is <a href=\"https://cyphersolver.com/mauborgne1915.html\">solved</a> using AI.</p>\n<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>\n<p>Where: T",
+      "source": "Schneier on Security",
+      "published": "2026-12-22T08:11:56.711619+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
+      "title": "Upcoming Speaking Engagements",
+      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+      "summary": "<p>This is a current list of where and when I am scheduled to speak:</p>\n<ul>\n<li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>\n</ul>\n<p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-22T08:11:56.711397+00:00",
+      "raw_score": 0.0,
+      "score": 20,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 7.97
+    },
+    {
       "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
       "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
       "summary": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
@@ -768,194 +813,14 @@
         "General"
       ],
       "threshold": 7.18
-    },
-    {
-      "title": "The AI winners and losers of 2026 – from useful to just plain evil",
-      "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
-      "summary": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work – and call out trends that have me worried about 2027.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.561037+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
-      "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
-      "summary": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560919+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
-      "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
-      "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560797+00:00",
-      "raw_score": 5.858630029524237,
-      "score": 62,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027",
-      "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
-      "summary": "Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560663+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
-      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560543+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Apple just launched a revamped Health app – here’s what’s new",
-      "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
-      "summary": "Historically a rather bare-bones app, Health now has more actionable insights.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560412+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-      "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-      "summary": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560303+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
-      "url": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
-      "summary": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.560137+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-      "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
-      "source": "ZDNet Security",
-      "published": "2026-12-15T05:53:44.559987+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p>\n<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>\n<p>Over a five-month period from July through November 2026, we submi",
-      "source": "Schneier on Security",
-      "published": "2026-12-15T05:53:33.531713+00:00",
-      "raw_score": 1.754802988759355,
-      "score": 34,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Data Breach"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "summary": "<p>Another historical cipher is <a href=\"https://cyphersolver.com/mauborgne1915.html\">solved</a> using AI.</p>\n<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>\n<p>Where: T",
-      "source": "Schneier on Security",
-      "published": "2026-12-15T05:53:33.530974+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
-    },
-    {
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "summary": "<p>This is a current list of where and when I am scheduled to speak:</p>\n<ul>\n<li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>\n</ul>\n<p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-15T05:53:33.530738+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.32
     }
   ],
-  "updated": "2026-12-22T01:06:04.992871+00:00",
+  "updated": "2026-12-22T08:12:08.102939+00:00",
   "stats": {
-    "total": 63,
-    "relevant": 7,
-    "critical": 2,
-    "new_this_run": 5,
+    "total": 54,
+    "relevant": 6,
+    "critical": 1,
+    "new_this_run": 3,
     "sources": 3
   }
 }
