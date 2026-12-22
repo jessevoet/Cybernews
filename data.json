@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "summary": "You basically need to sign in or start over from scratch.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T21:44:15.401850+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
+      "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
+      "summary": "A new extension from the Electronic Freedom Foundation puts the kibosh on AI summaries in search results across most of the major browsers.",
+      "source": "ZDNet Security",
+      "published": "2026-12-22T21:44:15.401626+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
       "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
       "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
       "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
@@ -831,12 +861,12 @@
       "threshold": 7.18
     }
   ],
-  "updated": "2026-12-22T16:19:23.714641+00:00",
+  "updated": "2026-12-22T21:44:16.865440+00:00",
   "stats": {
-    "total": 55,
+    "total": 57,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 1,
+    "new_this_run": 2,
     "sources": 3
   }
 }
