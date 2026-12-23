@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "I tried Google Home’s big December update – now Santa is a command away",
+      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+      "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+      "source": "ZDNet Security",
+      "published": "2026-12-23T01:52:20.429049+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
+      "source": "Google Project Zero",
+      "published": "2026-12-23T01:52:14.399087+00:00",
+      "raw_score": 5.8247662231928174,
+      "score": 51,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "AI Recovers Typing from Audio",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>\n<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-23T01:52:08.732025+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
       "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
       "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
       "summary": "You basically need to sign in or start over from scratch.",
@@ -754,119 +799,14 @@
         "Vulnerability"
       ],
       "threshold": 7.33
-    },
-    {
-      "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
-      "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
-      "summary": "Your next phone may contain refurbished memory, and you’ll never know.",
-      "source": "ZDNet Security",
-      "published": "2026-12-16T01:44:35.979976+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
-      "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
-      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
-      "source": "ZDNet Security",
-      "published": "2026-12-16T01:44:35.979888+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-      "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
-      "summary": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
-      "source": "ZDNet Security",
-      "published": "2026-12-16T01:44:35.979795+00:00",
-      "raw_score": 1.5715701864657534,
-      "score": 34,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
-      "source": "ZDNet Security",
-      "published": "2026-12-16T01:44:35.979668+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
-      "source": "Google Project Zero",
-      "published": "2026-12-16T01:44:29.876865+00:00",
-      "raw_score": 5.8247662231928174,
-      "score": 63,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "What Apple Knows About Its Users",
-      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "summary": "<p><a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Interesting</a>:</p>\n<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the ",
-      "source": "Schneier on Security",
-      "published": "2026-12-16T01:44:23.880772+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>\n<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-16T01:44:23.879888+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.18
     }
   ],
-  "updated": "2026-12-22T21:44:16.865440+00:00",
+  "updated": "2026-12-23T01:52:21.709547+00:00",
   "stats": {
-    "total": 57,
+    "total": 53,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 2,
+    "new_this_run": 3,
     "sources": 3
   }
 }
