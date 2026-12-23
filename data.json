@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+      "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
+      "summary": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804, that I and 14 others reported. This issue is an incomplete fix for CVE-2026-50343, a bug dubbed “Dark Elevator” by Calif. The root cause of the bug was a dangling COM object registration for the CrossDevice COM object with the CLSID {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}. A COM registration typically needs two parts: a server executable, which for in-process components is a ",
+      "source": "Google Project Zero",
+      "published": "2026-12-23T16:06:34.912332+00:00",
+      "raw_score": 6.593552252651085,
+      "score": 54,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+      "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+      "summary": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome’s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (45 versus 37) with a 25% overlap in the specific bugs reported. Since this comparison methodology has a tendency to underestimate overlap, we also performed dedicated experiments to ",
+      "source": "Google Project Zero",
+      "published": "2026-12-23T16:06:34.911970+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "summary": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>\n<p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-code-for-loopholes\">just</a> <a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href=\"https://lexifina.com/blo",
+      "source": "Schneier on Security",
+      "published": "2026-12-23T16:06:29.376733+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 10.81
+    },
+    {
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "summary": "<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai\">The Guardian</a>.</em></p>\n<p>AI is coming for biology.</p>\n<p>Last week, Anthropic <a href=\"https://www.anthropic.com/conjectures\">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other publ",
+      "source": "Schneier on Security",
+      "published": "2026-12-23T16:06:29.376011+00:00",
+      "raw_score": 0.0,
+      "score": 27,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.81
+    },
+    {
       "title": "I tried Google Home’s big December update – now Santa is a command away",
       "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
       "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
@@ -754,59 +814,14 @@
         "General"
       ],
       "threshold": 7.43
-    },
-    {
-      "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
-      "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
-      "summary": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804, that I and 14 others reported. This issue is an incomplete fix for CVE-2026-50343, a bug dubbed “Dark Elevator” by Calif. The root cause of the bug was a dangling COM object registration for the CrossDevice COM object with the CLSID {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}. A COM registration typically needs two parts: a server executable, which for in-process components is a ",
-      "source": "Google Project Zero",
-      "published": "2026-12-16T12:59:13.049370+00:00",
-      "raw_score": 6.593552252651085,
-      "score": 67,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 7.33
-    },
-    {
-      "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
-      "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
-      "summary": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome’s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (45 versus 37) with a 25% overlap in the specific bugs reported. Since this comparison methodology has a tendency to underestimate overlap, we also performed dedicated experiments to ",
-      "source": "Google Project Zero",
-      "published": "2026-12-16T12:59:13.049004+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.33
-    },
-    {
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "summary": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>\n<p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-code-for-loopholes\">just</a> <a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href=\"https://lexifina.com/blo",
-      "source": "Schneier on Security",
-      "published": "2026-12-16T12:59:08.104949+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 7.33
     }
   ],
-  "updated": "2026-12-23T08:01:38.822998+00:00",
+  "updated": "2026-12-23T16:06:42.007427+00:00",
   "stats": {
-    "total": 53,
+    "total": 54,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 0,
+    "new_this_run": 4,
     "sources": 3
   }
 }
