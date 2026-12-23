@@ -801,12 +801,12 @@
       "threshold": 7.33
     }
   ],
-  "updated": "2026-12-23T01:52:21.709547+00:00",
+  "updated": "2026-12-23T08:01:38.822998+00:00",
   "stats": {
     "total": 53,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 3,
+    "new_this_run": 0,
     "sources": 3
   }
 }
