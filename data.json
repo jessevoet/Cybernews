@@ -723,30 +723,14 @@
         "General"
       ],
       "threshold": 7.65
-    },
-    {
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p>\n<p>It&#8217;s been a crazy week for cryptography and AI.</p>\n<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>\n<p>Getting that math right u",
-      "source": "Schneier on Security",
-      "published": "2026-12-17T01:58:32.789597+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability",
-        "ICS / OT"
-      ],
-      "threshold": 7.43
     }
   ],
-  "updated": "2026-12-23T21:42:41.090902+00:00",
+  "updated": "2026-12-24T02:02:57.947736+00:00",
   "stats": {
-    "total": 49,
-    "relevant": 7,
-    "critical": 2,
-    "new_this_run": 2,
+    "total": 48,
+    "relevant": 6,
+    "critical": 1,
+    "new_this_run": 0,
     "sources": 3
   }
 }
