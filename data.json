@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "AI Used to Recover Shredded Documents",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "summary": "<p>This technology isn&#8217;t new, but now it&#8217;s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p>\n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>\n<p>The way I know this is done is that all the documents are ",
+      "source": "Schneier on Security",
+      "published": "2026-12-25T16:05:39.933461+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
       "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
       "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
       "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
@@ -708,24 +723,9 @@
         "Vulnerability"
       ],
       "threshold": 7.97
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "summary": "<p>This technology isn&#8217;t new, but now it&#8217;s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p>\n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>\n<p>The way I know this is done is that all the documents are ",
-      "source": "Schneier on Security",
-      "published": "2026-12-18T13:30:01.912461+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.65
     }
   ],
-  "updated": "2026-12-25T08:38:42.035301+00:00",
+  "updated": "2026-12-25T16:05:52.142178+00:00",
   "stats": {
     "total": 48,
     "relevant": 6,
