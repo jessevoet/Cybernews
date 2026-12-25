@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
+      "source": "Google Project Zero",
+      "published": "2026-12-25T08:38:35.009749+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
       "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
       "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
       "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
@@ -708,44 +723,14 @@
         "General"
       ],
       "threshold": 7.65
-    },
-    {
-      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
-      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
-      "source": "Google Project Zero",
-      "published": "2026-12-18T06:01:00.710049+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.65
-    },
-    {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>\n<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-18T06:00:55.292193+00:00",
-      "raw_score": 0.0,
-      "score": 22,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.65
     }
   ],
-  "updated": "2026-12-25T01:58:53.359807+00:00",
+  "updated": "2026-12-25T08:38:42.035301+00:00",
   "stats": {
-    "total": 49,
+    "total": 48,
     "relevant": 6,
     "critical": 1,
-    "new_this_run": 0,
+    "new_this_run": 1,
     "sources": 3
   }
 }
