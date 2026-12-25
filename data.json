@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+      "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
+      "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+      "source": "ZDNet Security",
+      "published": "2026-12-25T21:45:06.094733+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
+      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
+      "source": "ZDNet Security",
+      "published": "2026-12-25T21:45:06.094619+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "I gave my iPhone a classic iPod makeover – try it for free",
+      "url": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
+      "summary": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
+      "source": "ZDNet Security",
+      "published": "2026-12-25T21:45:06.094509+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "source": "ZDNet Security",
+      "published": "2026-12-25T21:45:06.094416+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that like",
+      "source": "Google Project Zero",
+      "published": "2026-12-25T21:44:59.720690+00:00",
+      "raw_score": 6.344596618397667,
+      "score": 51,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "Vulnerability"
+      ],
+      "threshold": 11.16
+    },
+    {
       "title": "AI Used to Recover Shredded Documents",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "summary": "<p>This technology isn&#8217;t new, but now it&#8217;s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p>\n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>\n<p>The way I know this is done is that all the documents are ",
@@ -648,89 +723,14 @@
         "General"
       ],
       "threshold": 7.75
-    },
-    {
-      "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
-      "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
-      "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
-      "source": "ZDNet Security",
-      "published": "2026-12-18T18:30:36.777173+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
-      "source": "ZDNet Security",
-      "published": "2026-12-18T18:30:36.777058+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "I gave my iPhone a classic iPod makeover – try it for free",
-      "url": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
-      "summary": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
-      "source": "ZDNet Security",
-      "published": "2026-12-18T18:30:36.776950+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
-      "source": "ZDNet Security",
-      "published": "2026-12-18T18:30:36.776830+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that like",
-      "source": "Google Project Zero",
-      "published": "2026-12-18T18:30:29.594926+00:00",
-      "raw_score": 6.344596618397667,
-      "score": 61,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "Vulnerability"
-      ],
-      "threshold": 7.97
     }
   ],
-  "updated": "2026-12-25T16:05:52.142178+00:00",
+  "updated": "2026-12-25T21:45:07.340096+00:00",
   "stats": {
     "total": 48,
     "relevant": 6,
     "critical": 1,
-    "new_this_run": 1,
+    "new_this_run": 5,
     "sources": 3
   }
 }
