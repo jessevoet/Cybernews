@@ -710,12 +710,12 @@
       "threshold": 7.75
     }
   ],
-  "updated": "2026-12-26T14:39:09.202145+00:00",
+  "updated": "2026-12-26T19:12:56.561360+00:00",
   "stats": {
     "total": 47,
     "relevant": 6,
     "critical": 1,
-    "new_this_run": 2,
+    "new_this_run": 0,
     "sources": 3
   }
 }
