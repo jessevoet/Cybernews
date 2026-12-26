@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "url": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+      "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+      "source": "ZDNet Security",
+      "published": "2026-12-26T01:55:15.258447+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>\n<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation",
+      "source": "Schneier on Security",
+      "published": "2026-12-26T01:55:04.412991+00:00",
+      "raw_score": 1.5807233308094533,
+      "score": 31,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
+      "source": "Schneier on Security",
+      "published": "2026-12-26T01:55:04.412210+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 11.16
+    },
+    {
       "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
       "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
       "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
@@ -678,59 +723,14 @@
         "General"
       ],
       "threshold": 7.75
-    },
-    {
-      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
-      "url": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
-      "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
-      "source": "ZDNet Security",
-      "published": "2026-12-18T22:32:22.183408+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "summary": "<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>\n<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the ",
-      "source": "Schneier on Security",
-      "published": "2026-12-18T22:32:12.617013+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
-    },
-    {
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>\n<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation",
-      "source": "Schneier on Security",
-      "published": "2026-12-18T22:32:12.616114+00:00",
-      "raw_score": 1.5807233308094533,
-      "score": 33,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
     }
   ],
-  "updated": "2026-12-25T21:45:07.340096+00:00",
+  "updated": "2026-12-26T01:55:16.423435+00:00",
   "stats": {
     "total": 48,
     "relevant": 6,
     "critical": 1,
-    "new_this_run": 5,
+    "new_this_run": 3,
     "sources": 3
   }
 }
