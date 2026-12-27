@@ -693,26 +693,11 @@
         "General"
       ],
       "threshold": 7.75
-    },
-    {
-      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
-      "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
-      "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
-      "source": "ZDNet Security",
-      "published": "2026-12-20T19:00:59.042249+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
     }
   ],
-  "updated": "2026-12-27T17:11:15.836860+00:00",
+  "updated": "2026-12-27T21:41:32.785247+00:00",
   "stats": {
-    "total": 47,
+    "total": 46,
     "relevant": 6,
     "critical": 1,
     "new_this_run": 0,
