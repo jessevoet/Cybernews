@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
+      "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+      "source": "ZDNet Security",
+      "published": "2026-12-28T20:28:26.529139+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+      "source": "ZDNet Security",
+      "published": "2026-12-28T20:28:26.529036+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
+      "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+      "url": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+      "summary": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
+      "source": "ZDNet Security",
+      "published": "2026-12-28T20:28:26.527928+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
+      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
+      "source": "Google Project Zero",
+      "published": "2026-12-28T20:28:20.554026+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p>\n<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, includ",
+      "source": "Schneier on Security",
+      "published": "2026-12-28T20:28:00.731123+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
+      "title": "Backdoor in Debian Linux",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "summary": "<p>Google just discovered a <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">backdoor</a> in Debian Linux:</p>\n<blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.</p>\n<p>This backdoor was added in<br>\n<a href=\"https://sals",
+      "source": "Schneier on Security",
+      "published": "2026-12-28T20:28:00.730557+00:00",
+      "raw_score": 3.848487488018401,
+      "score": 41,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Malware"
+      ],
+      "threshold": 10.77
+    },
+    {
       "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
       "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
       "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all of Android, until it was patched in January 2026. While we had an exploit chain for the Pixel 9, we wanted to see if it was possible to write a similar exploit chain for Pixel 10. Updating the Dolby Exploit Altering our exploit for CVE-2025-54957 was fairly straightforward. The m",
@@ -633,74 +723,14 @@
         "General"
       ],
       "threshold": 7.97
-    },
-    {
-      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
-      "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
-      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
-      "source": "ZDNet Security",
-      "published": "2026-12-21T18:23:41.741027+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
-    },
-    {
-      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
-      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
-      "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
-      "source": "ZDNet Security",
-      "published": "2026-12-21T18:23:41.740899+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
-    },
-    {
-      "title": "On the Effectiveness of Mutational Grammar Fuzzing",
-      "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
-      "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case of coverage-guided grammar fuzzing, if the resulting sample (after the mutation) triggers previously unseen code coverage, this sample is saved to the ",
-      "source": "Google Project Zero",
-      "published": "2026-12-21T18:23:36.104841+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
-    },
-    {
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p>\n<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, includ",
-      "source": "Schneier on Security",
-      "published": "2026-12-21T18:23:30.641955+00:00",
-      "raw_score": 0.0,
-      "score": 23,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.75
     }
   ],
-  "updated": "2026-12-28T09:01:01.081968+00:00",
+  "updated": "2026-12-28T20:28:27.631611+00:00",
   "stats": {
-    "total": 46,
-    "relevant": 6,
-    "critical": 1,
-    "new_this_run": 0,
+    "total": 48,
+    "relevant": 7,
+    "critical": 2,
+    "new_this_run": 6,
     "sources": 3
   }
 }
