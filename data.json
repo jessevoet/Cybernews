@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+      "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+      "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
+      "source": "ZDNet Security",
+      "published": "2026-12-29T19:24:10.489150+00:00",
+      "raw_score": 13.926780101946292,
+      "score": 87,
+      "is_relevant": true,
+      "critical": true,
+      "categories": [
+        "Vulnerability",
+        "Advisory"
+      ],
+      "threshold": 10.47
+    },
+    {
+      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+      "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
+      "summary": "Regularly backing up your PC is always important. But how to navigate Windows’ confusing array of built-in options? Here’s my best advice.",
+      "source": "ZDNet Security",
+      "published": "2026-12-29T19:24:10.488502+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
+      "title": "On the AI Cryptography “Crisis”",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "summary": "<p>I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse.</p>\n<p>Peter Gutmann wrote a <a href=\"https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\">nice essay</a> about this:</p>\n<blockquote><p> Let&#8217;s go back in time a bit. In 2012 a number of researchers independently d",
+      "source": "Schneier on Security",
+      "published": "2026-12-29T19:23:59.545461+00:00",
+      "raw_score": 1.630934542493989,
+      "score": 33,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
       "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
       "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
@@ -677,30 +723,14 @@
         "General"
       ],
       "threshold": 10.81
-    },
-    {
-      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-      "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-      "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
-      "source": "ZDNet Security",
-      "published": "2026-12-22T16:19:22.380152+00:00",
-      "raw_score": 13.926780101946292,
-      "score": 85,
-      "is_relevant": true,
-      "critical": true,
-      "categories": [
-        "Vulnerability",
-        "Advisory"
-      ],
-      "threshold": 10.81
     }
   ],
-  "updated": "2026-12-29T11:50:54.303495+00:00",
+  "updated": "2026-12-29T19:24:11.571202+00:00",
   "stats": {
-    "total": 46,
+    "total": 48,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 1,
+    "new_this_run": 3,
     "sources": 3
   }
 }
