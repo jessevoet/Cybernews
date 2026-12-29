@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
+      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
+      "source": "ZDNet Security",
+      "published": "2026-12-29T11:50:53.088969+00:00",
+      "raw_score": 0.0,
+      "score": 24,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.77
+    },
+    {
       "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
       "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
       "summary": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
@@ -678,59 +693,14 @@
         "Advisory"
       ],
       "threshold": 10.81
-    },
-    {
-      "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
-      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
-      "source": "ZDNet Security",
-      "published": "2026-12-22T08:12:06.871751+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "summary": "<p>Another historical cipher is <a href=\"https://cyphersolver.com/mauborgne1915.html\">solved</a> using AI.</p>\n<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>\n<p>Where: T",
-      "source": "Schneier on Security",
-      "published": "2026-12-22T08:11:56.711619+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
-    },
-    {
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "summary": "<p>This is a current list of where and when I am scheduled to speak:</p>\n<ul>\n<li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>\n</ul>\n<p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-22T08:11:56.711397+00:00",
-      "raw_score": 0.0,
-      "score": 20,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 7.97
     }
   ],
-  "updated": "2026-12-29T03:18:49.717721+00:00",
+  "updated": "2026-12-29T11:50:54.303495+00:00",
   "stats": {
-    "total": 48,
+    "total": 46,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 5,
+    "new_this_run": 1,
     "sources": 3
   }
 }
