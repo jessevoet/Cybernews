@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "I tried Google Home’s big December update – now Gemini gets to the point",
+      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+      "summary": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
+      "source": "ZDNet Security",
+      "published": "2026-12-30T07:43:10.854273+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
+      "source": "Google Project Zero",
+      "published": "2026-12-30T07:43:03.711303+00:00",
+      "raw_score": 5.8247662231928174,
+      "score": 52,
+      "is_relevant": true,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
       "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
       "summary": "You basically need to sign in or start over from scratch.",
@@ -693,59 +723,14 @@
         "General"
       ],
       "threshold": 10.81
-    },
-    {
-      "title": "I tried Google Home’s big December update – now Santa is a command away",
-      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
-      "source": "ZDNet Security",
-      "published": "2026-12-23T01:52:20.429049+00:00",
-      "raw_score": 0.0,
-      "score": 27,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 10.81
-    },
-    {
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I deci",
-      "source": "Google Project Zero",
-      "published": "2026-12-23T01:52:14.399087+00:00",
-      "raw_score": 5.8247662231928174,
-      "score": 51,
-      "is_relevant": true,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 10.81
-    },
-    {
-      "title": "AI Recovers Typing from Audio",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>\n<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>",
-      "source": "Schneier on Security",
-      "published": "2026-12-23T01:52:08.732025+00:00",
-      "raw_score": 0.0,
-      "score": 27,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 10.81
     }
   ],
-  "updated": "2026-12-30T01:00:12.238562+00:00",
+  "updated": "2026-12-30T07:43:12.227334+00:00",
   "stats": {
-    "total": 49,
+    "total": 48,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 3,
+    "new_this_run": 2,
     "sources": 3
   }
 }
