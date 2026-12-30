@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "summary": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
+      "source": "ZDNet Security",
+      "published": "2026-12-30T15:39:44.866728+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "I tried Google Home’s big December update – now Gemini gets to the point",
       "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
       "summary": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
@@ -725,12 +740,12 @@
       "threshold": 10.81
     }
   ],
-  "updated": "2026-12-30T07:43:12.227334+00:00",
+  "updated": "2026-12-30T15:39:46.159048+00:00",
   "stats": {
-    "total": 48,
+    "total": 49,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 2,
+    "new_this_run": 1,
     "sources": 3
   }
 }
