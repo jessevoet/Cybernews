@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "source": "ZDNet Security",
+      "published": "2026-12-31T22:58:02.285540+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "Testing race conditions with memory access tracing and stack-based delay injection",
       "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
       "summary": "Many security bugs are race conditions, where multi-threaded execution has to occur with the right interleaving for a negative effect to appear. This creates challenges for several use cases: Confirming bug candidates that have been discovered manually or through static analysis. Regression tests: After fixing a race condition bug, there is often no good way to write a regression test that reliably triggers the bug as part of a test suite. Automatic bug discovery, such as fuzzing: It is hard for",
@@ -708,74 +723,14 @@
         "General"
       ],
       "threshold": 11.16
-    },
-    {
-      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
-      "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
-      "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
-      "source": "ZDNet Security",
-      "published": "2026-12-24T21:44:20.932877+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 11.16
-    },
-    {
-      "title": "The fastest way to delete Android apps you don’t need – and why you must",
-      "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-      "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
-      "source": "ZDNet Security",
-      "published": "2026-12-24T21:44:20.932767+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 11.16
-    },
-    {
-      "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-      "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-      "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
-      "source": "ZDNet Security",
-      "published": "2026-12-24T21:44:20.932663+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 11.16
-    },
-    {
-      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-      "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-      "summary": "Does the future of computing include keyboards?",
-      "source": "ZDNet Security",
-      "published": "2026-12-24T21:44:20.932554+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 11.16
     }
   ],
-  "updated": "2026-12-31T17:42:56.026965+00:00",
+  "updated": "2026-12-31T22:58:03.350661+00:00",
   "stats": {
-    "total": 51,
+    "total": 48,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 5,
+    "new_this_run": 1,
     "sources": 3
   }
 }
