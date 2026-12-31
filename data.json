@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "How to use your Android phone one-handed: 6 settings that make it easier",
+      "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+      "summary": "Whether it’s out of convenience or necessity, using your phone one-handed is easier than ever. Here’s how to set up your device.",
+      "source": "ZDNet Security",
+      "published": "2026-12-31T02:01:37.701203+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
       "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
       "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
@@ -770,12 +785,12 @@
       "threshold": 11.16
     }
   ],
-  "updated": "2026-12-30T21:43:54.385449+00:00",
+  "updated": "2026-12-31T02:01:38.790891+00:00",
   "stats": {
-    "total": 51,
+    "total": 52,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 8,
+    "new_this_run": 1,
     "sources": 3
   }
 }
