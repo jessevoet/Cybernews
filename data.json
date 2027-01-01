@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
+      "source": "Google Project Zero",
+      "published": "2027-01-01T11:59:14.750376+00:00",
+      "raw_score": 0.0,
+      "score": 26,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "General"
+      ],
+      "threshold": 10.47
+    },
+    {
       "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
       "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
       "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
@@ -708,29 +723,14 @@
         "General"
       ],
       "threshold": 11.16
-    },
-    {
-      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
-      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-      "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have ",
-      "source": "Google Project Zero",
-      "published": "2026-12-25T08:38:35.009749+00:00",
-      "raw_score": 0.0,
-      "score": 24,
-      "is_relevant": false,
-      "critical": false,
-      "categories": [
-        "General"
-      ],
-      "threshold": 11.16
     }
   ],
-  "updated": "2027-01-01T03:29:58.601798+00:00",
+  "updated": "2027-01-01T11:59:21.441023+00:00",
   "stats": {
     "total": 48,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 0,
+    "new_this_run": 1,
     "sources": 3
   }
 }
