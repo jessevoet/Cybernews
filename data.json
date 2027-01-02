@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "I Was on Lex Fridman’s Podcast",
+      "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "summary": "<p>Late last year I sat down with Lex Fridman for a 3+ hour interview. It&#8217;s <a href=\"https://lexfridman.com/bruce-schneier\">been</a> <a href=\"https://www.youtube.com/watch?v=NljjYWP_4g0\">published</a> (transcript <a href=\"https://lexfridman.com/bruce-schneier-transcript\">here</a>).</p>\n<p>We talked about cryptography, AI, hacking&#8230;many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it ",
+      "source": "Schneier on Security",
+      "published": "2027-01-02T19:49:31.151950+00:00",
+      "raw_score": 0.0,
+      "score": 28,
+      "is_relevant": false,
+      "critical": false,
+      "categories": [
+        "ICS / OT"
+      ],
+      "threshold": 10.17
+    },
+    {
       "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
       "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
       "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all of Android, until it was patched in January 2026. While we had an exploit chain for the Pixel 9, we wanted to see if it was possible to write a similar exploit chain for Pixel 10. Updating the Dolby Exploit Altering our exploit for CVE-2025-54957 was fairly straightforward. The m",
@@ -725,12 +740,12 @@
       "threshold": 10.77
     }
   ],
-  "updated": "2027-01-02T14:57:12.573741+00:00",
+  "updated": "2027-01-02T19:49:44.906324+00:00",
   "stats": {
-    "total": 48,
+    "total": 49,
     "relevant": 7,
     "critical": 2,
-    "new_this_run": 2,
+    "new_this_run": 1,
     "sources": 3
   }
 }
